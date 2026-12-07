@@ -41,4 +41,6 @@ Exploring computational efficiency in modern deep learning, with a particular in
 
 Open to six-month research and engineering internships starting May 2027.
 
-[LinkedIn](https://www.linkedin.com/in/vitorzielinski/)
+<a href="https://www.linkedin.com/in/vitorzielinski/">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
