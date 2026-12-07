@@ -42,5 +42,5 @@ Exploring computational efficiency in modern deep learning, with a particular in
 Open to six-month research and engineering internships starting May 2027.
 
 <a href="https://www.linkedin.com/in/vitorzielinski/">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHJlY3Qgd2lkdGg9IjI0IiBoZWlnaHQ9IjI0IiByeD0iMiIgZmlsbD0id2hpdGUiLz48cGF0aCBmaWxsPSIjMEE2NkMyIiBkPSJNNCA5aDMuNXYxMUg0ek01Ljc1IDMuNWEyIDIgMCAxIDAgMCA0IDIgMiAwIDAgMCAwLTR6TTEwIDloMy40djEuNWMuOC0xLjIgMi0xLjggMy41LTEuOCAzIDAgNC4xIDEuOCA0LjEgNC44VjIwaC0zLjV2LTZjMC0xLjUtLjUtMi4zLTEuOC0yLjMtMS41IDAtMi4yIDEtMi4yIDIuNVYyMEgxMHoiLz48L3N2Zz4%3D" alt="LinkedIn"/>
 </a>
