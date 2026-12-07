@@ -1,18 +1,44 @@
-### Olá, eu sou o Vítor Prata 👋
+# Vítor Prata Zielinski
 
-[![Linkedin](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vitor-prata-zielinski-601425252/)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/zielinski.zi/)
+**Computer Engineering | Applied Mathematics | Machine Learning**
 
-![rotiv2809's GitHub stats](https://github-readme-stats.vercel.app/api?username=rotiv2809&show_icons=true&theme=onedark)
+I am a final-year engineering student at ENSAE Paris, pursuing a Master's degree in Data Science at Institut Polytechnique de Paris, with a background in Computer Engineering from IME, Brazil.
 
-## Tecnologias que eu uso no meu dia
+My interests lie at the intersection of mathematical research and computational systems, particularly in understanding how machine learning models can be trained and deployed more efficiently.
 
-<div style = "display: inline_block"><br/>
-    <img align="center" alt="html15" src = "https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white">
-    <img align="center" alt="html15" src = "https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white">
-    <img align="center" alt="html15" src = "https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E">
-    <img align="center" alt="html15" src = "https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white">
-    <img align="center" alt="html15" src = "https://img.shields.io/badge/Python-14354C?style=for-the-badge&logo=python&logoColor=white">
-</div><br/>
+## Research Interests
 
-Estudante de engenharia da computação fascinado por tecnologia e viciado em aprender coisas novas.
+- Machine Learning Systems
+- High-Performance and Distributed Computing
+- Memory-Efficient Training and Inference
+- Deep Learning Architectures
+- Numerical Optimization
+
+## Education & Research
+
+| Institution | Program / Experience |
+|---|---|
+| Institut Polytechnique de Paris | M2 Data Science (2026–2027) |
+| ENSAE Paris | Engineering — Data Science, Statistics and Learning (2025–2027) |
+| Inria — FAIRPLAY | Research Internship — Distributional Shapley Values and Robust Statistics (2026) |
+| Military Institute of Engineering (IME) | Computer Engineering Studies (2022–2024) |
+
+## Technical Background
+
+**Programming:** Python, C, C++
+
+**Scientific Computing & Machine Learning:** PyTorch, NumPy, Scikit-learn, Pandas
+
+**Mathematical Foundations:** Probability, Statistics, Linear Algebra, Numerical Optimization
+
+**Development Tools:** Linux, Git, Docker, SQL, LaTeX
+
+## Current Focus
+
+Exploring computational efficiency in modern deep learning, with a particular interest in parallel computing, memory optimization and distributed training.
+
+---
+
+Open to six-month research and engineering internships starting May 2027.
+
+[LinkedIn](https://www.linkedin.com/in/vitorzielinski/)
